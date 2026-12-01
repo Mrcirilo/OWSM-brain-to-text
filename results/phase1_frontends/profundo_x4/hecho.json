@@ -1,0 +1,18 @@
+{
+ "nombre": "profundo_x4",
+ "frontend": "profundo",
+ "subsample": 4,
+ "epocas": 40,
+ "mejor_epoca": 36,
+ "valid_acc": 0.877,
+ "valid_cer_ctc": 0.235,
+ "wer_beam": 0.20624669137109583,
+ "cer_beam": 0.15720977553572565,
+ "wer_ctc": 0.28713605082053995,
+ "cer_ctc": 0.21195871044320566,
+ "horas_entrenamiento": 3.025994444444444,
+ "min_por_epoca": 4.534333333333333,
+ "memoria_reservada_GB": 18.004,
+ "s_beam_por_frase": 0.7722314738291008,
+ "min_evaluar": 18.9
+}

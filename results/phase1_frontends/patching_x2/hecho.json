@@ -1,0 +1,18 @@
+{
+ "nombre": "patching_x2",
+ "frontend": "patching",
+ "subsample": 2,
+ "epocas": 40,
+ "mejor_epoca": 35,
+ "valid_acc": 0.824,
+ "valid_cer_ctc": 0.401,
+ "wer_beam": 0.304923239809423,
+ "cer_beam": 0.24729222747408805,
+ "wer_ctc": 0.4618316569613552,
+ "cer_ctc": 0.43432459356917275,
+ "horas_entrenamiento": 5.151522222222222,
+ "min_por_epoca": 7.726416666666666,
+ "memoria_reservada_GB": 21.76,
+ "s_beam_por_frase": 1.5503832447913386,
+ "min_evaluar": 37.4
+}

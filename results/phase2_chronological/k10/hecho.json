@@ -1,0 +1,41 @@
+{
+ "k": 10,
+ "version_eval": 2,
+ "trials_train": 2135,
+ "trials_reserva": 231,
+ "epocas_max": 16,
+ "epocas_hechas": 16,
+ "mejor_epoca": 14,
+ "acc_reserva": 0.872,
+ "horas_entrenar": 0.86,
+ "sesion_siguiente": 11,
+ "wer_todas_beam": 0.6668078348332451,
+ "wer_vistas_beam": 0.26566179934055584,
+ "wer_futuras_beam": 0.7831193662933624,
+ "wer_siguiente_beam": 0.4536741214057508,
+ "wer_todas_ctc": 0.717204870301747,
+ "wer_vistas_ctc": 0.33678756476683935,
+ "wer_futuras_ctc": 0.8275061458617864,
+ "wer_siguiente_ctc": 0.5527156549520766,
+ "min_evaluar": 22.4,
+ "F2": {
+  "ks": [
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40
+  ],
+  "reserva": 0.1,
+  "vueltas": 40,
+  "pasos_min": 4000,
+  "pasos_epoca": 250,
+  "paciencia": 6,
+  "tramo": 4,
+  "beam_por_sesion": null,
+  "guardar_pesos": true
+ }
+}

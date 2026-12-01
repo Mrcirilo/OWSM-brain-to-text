@@ -1,0 +1,20 @@
+{
+ "decoder": "congelado",
+ "pesos": "owsm",
+ "entrena": "nada",
+ "lr_escala": 0.0,
+ "entrenables_M": 52.73,
+ "totales_M": 105.38,
+ "mejor_epoca": 59,
+ "valid_acc": 0.873,
+ "frases": 1426,
+ "wer_beam": 0.19862361037586024,
+ "cer_beam": 0.15352169397401386,
+ "wer_ctc": 0.2699841185812599,
+ "cer_ctc": 0.21876258504843257,
+ "wer_senal_falsa": 1.1625766871165644,
+ "horas_entrenamiento": 3.45,
+ "min_por_epoca": 3.44,
+ "memoria_GB": 8.95,
+ "s_beam_por_frase": 0.769
+}

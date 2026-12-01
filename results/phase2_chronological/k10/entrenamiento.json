@@ -1,0 +1,9 @@
+{
+ "trials_train": 2135,
+ "trials_reserva": 231,
+ "epocas_max": 16,
+ "epocas_hechas": 16,
+ "mejor_epoca": 14,
+ "acc_reserva": 0.872,
+ "horas_entrenar": 0.86
+}

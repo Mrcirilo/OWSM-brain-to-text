@@ -1,0 +1,18 @@
+{
+ "nombre": "conv1d_x2",
+ "frontend": "conv1d",
+ "subsample": 2,
+ "epocas": 40,
+ "mejor_epoca": 39,
+ "valid_acc": 0.849,
+ "valid_cer_ctc": 0.345,
+ "wer_beam": 0.25410269984118583,
+ "cer_beam": 0.2006613111765828,
+ "wer_ctc": 0.38898888300688195,
+ "cer_ctc": 0.3668157442930117,
+ "horas_entrenamiento": 5.171975,
+ "min_por_epoca": 7.75975,
+ "memoria_reservada_GB": 21.76,
+ "s_beam_por_frase": 1.4596288306181426,
+ "min_evaluar": 35.3
+}

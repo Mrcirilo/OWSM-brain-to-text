@@ -1,0 +1,5 @@
+{
+ "modelo": "lora",
+ "epoca": 60,
+ "valid_acc": 0.863
+}

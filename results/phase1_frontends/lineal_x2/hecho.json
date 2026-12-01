@@ -1,0 +1,18 @@
+{
+ "nombre": "lineal_x2",
+ "frontend": "lineal",
+ "subsample": 2,
+ "epocas": 40,
+ "mejor_epoca": 38,
+ "valid_acc": 0.853,
+ "valid_cer_ctc": 0.283,
+ "wer_beam": 0.24309158284806776,
+ "cer_beam": 0.1915046948854363,
+ "wer_ctc": 0.3143462149285336,
+ "cer_ctc": 0.2693995209733144,
+ "horas_entrenamiento": 5.107030555555555,
+ "min_por_epoca": 7.6699166666666665,
+ "memoria_reservada_GB": 21.76,
+ "s_beam_por_frase": 1.4825161125348962,
+ "min_evaluar": 35.8
+}

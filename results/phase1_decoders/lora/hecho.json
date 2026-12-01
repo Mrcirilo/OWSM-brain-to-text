@@ -1,0 +1,20 @@
+{
+ "decoder": "lora",
+ "pesos": "owsm",
+ "entrena": "lora",
+ "lr_escala": 1.0,
+ "entrenables_M": 52.88,
+ "totales_M": 105.53,
+ "mejor_epoca": 60,
+ "valid_acc": 0.863,
+ "frases": 1426,
+ "wer_beam": 0.2215987294865008,
+ "cer_beam": 0.17013925687276119,
+ "wer_ctc": 0.2813128639491795,
+ "cer_ctc": 0.21835986349859046,
+ "wer_senal_falsa": 1.165644171779141,
+ "horas_entrenamiento": 3.82,
+ "min_por_epoca": 3.8,
+ "memoria_GB": 9.45,
+ "s_beam_por_frase": 0.766
+}

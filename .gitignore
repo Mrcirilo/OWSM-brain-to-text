@@ -1,29 +1,19 @@
-# Datos pesados - viven en Drive, no en git
-proyecto/datos/
+# Data: lives in Google Drive, not in git
+data/
 *.h5
 *.hdf5
+
+# Model weights
 *.ckpt
 *.pth
+*.pt
 
-# LaTeX auxiliares (si no usas Overleaf sync)
-*.aux
-*.log
-*.out
-*.toc
-*.synctex.gz
-*.fdb_latexmk
-*.fls
-
-# Python
+# Python / Jupyter
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Sistema
-.DS_Store
-Thumbs.db
-
-# LaTeX - archivos auxiliares de compilación
+# LaTeX build files
 *.aux
 *.bbl
 *.bcf
@@ -40,4 +30,8 @@ Thumbs.db
 *.nav
 *.snm
 *.vrb
-*.bcf-SAVE-ERROR
+*-SAVE-ERROR
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+ "sesiones": 45,
+ "sesiones_con_val": 41,
+ "dias_entre_primera_y_ultima": 611,
+ "trials_train": 8072,
+ "trials_val": 1426,
+ "frases_distintas": 8565,
+ "frases_en_mas_de_una_sesion": 761,
+ "trials_val_con_frase_en_algun_train": 162,
+ "trials_val_con_frase_en_el_train_de_una_sesion_anterior": 71
+}

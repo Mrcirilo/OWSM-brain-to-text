@@ -1,0 +1,20 @@
+{
+ "decoder": "aleatorio",
+ "pesos": "azar",
+ "entrena": "todo",
+ "lr_escala": 1.0,
+ "entrenables_M": 105.38,
+ "totales_M": 105.38,
+ "mejor_epoca": 59,
+ "valid_acc": 0.802,
+ "frases": 1426,
+ "wer_beam": 0.2753838009528851,
+ "cer_beam": 0.23529536446300262,
+ "wer_ctc": 0.304923239809423,
+ "cer_ctc": 0.24496068165921278,
+ "wer_senal_falsa": 1.1457055214723926,
+ "horas_entrenamiento": 3.86,
+ "min_por_epoca": 3.85,
+ "memoria_GB": 10.07,
+ "s_beam_por_frase": 0.801
+}

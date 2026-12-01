@@ -1,0 +1,10 @@
+{
+ "epocas": 60,
+ "mejor_epoca": 59,
+ "valid_acc": 0.802,
+ "horas_entrenamiento": 3.86,
+ "min_por_epoca": 3.85,
+ "memoria_GB": 10.07,
+ "entrenables_M": 105.38,
+ "totales_M": 105.38
+}
