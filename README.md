@@ -173,12 +173,6 @@ The decoder comparison used a different optimisation and is not in this notebook
 }
 ```
 
-## Acknowledgements
-
-Supervised by David Gimeno Gómez and Salvador España Boquera (DSIC, Universitat Politècnica de València).
-
-This work builds on [ESPnet](https://github.com/espnet/espnet), ESPnet-EZ ([Someki et al., 2024](https://arxiv.org/abs/2409.09506)) and the [OWSM v3.1 base](https://huggingface.co/espnet/owsm_v3.1_ebf_base) model. The first version of the training notebook started from Masao Someki's ESPnet-EZ example for fine-tuning OWSM.
-
 ## References
 
 - Card, N. S., et al. (2024). An accurate and rapidly calibrating speech neuroprosthesis. *New England Journal of Medicine*, 391(7), 609–618. https://doi.org/10.1056/NEJMoa2314132
